@@ -1,6 +1,6 @@
 
 import { useEffect, useRef } from "react";
-import "./Wrap.scss";
+import "./wrap.scss";
 
 export default function Wrap() {
     const canvasRef = useRef(null);
