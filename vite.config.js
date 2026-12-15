@@ -3,6 +3,11 @@ import { defineConfig } from 'vite'
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
+  base: '/Portfolio/',
   plugins: [react(), tailwindcss()],
-  base: '/My-Portfolio/',
+  server: {
+    watch: {
+      usePolling: true,
+    },
+  },
 })
