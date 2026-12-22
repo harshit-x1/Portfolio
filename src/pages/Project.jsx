@@ -62,7 +62,7 @@ const projects = [
             { name: 'Axios', icon: SiAxios },
         ],
         live: 'https://expance-tracker-p5qg.onrender.com',
-        github: 'https://github.com/harshit-x1/Expance-tracker/settings/pages',
+        github: 'https://github.com/harshit-x1/Expance-tracker',
     }
 ]
 
