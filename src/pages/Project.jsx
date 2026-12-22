@@ -39,7 +39,7 @@ const projects = [
         category: 'PRODUCTIVITY TOOL',
         description:
             'A personal productivity dashboard featuring task management, daily planning, Pomodoro timer, goals and useful widgets.',
-        image: '/projects/productivity.png',
+        image: '/Projects/Project-2.png',
         technologies: [
             { name: 'HTML', icon: SiHtml5 },
             { name: 'CSS', icon: SiCss },
@@ -50,45 +50,46 @@ const projects = [
     },
     {
         number: '03',
-        name: 'Grocery Admin App',
+        name: 'Expense Tracker',
         category: 'REACT APPLICATION',
         description:
-            'A React-based grocery application with product management, user authentication and shopping cart functionality.',
-        image: '/projects/grocery.png',
+            'A personal finance management application with user authentication, income and expense tracking, transaction history, spending analysis and balance management.',
+        image: '/Projects/Project-3.png',
         technologies: [
             { name: 'React', icon: SiReact },
             { name: 'Redux Toolkit', icon: SiRedux },
             { name: 'Tailwind CSS', icon: SiTailwindcss },
+            { name: 'Axios', icon: SiAxios },
         ],
-        live: '',
-        github: '',
-    },
+        live: 'https://expance-tracker-p5qg.onrender.com',
+        github: 'https://github.com/harshit-x1/Expance-tracker/settings/pages',
+    }
 ]
 
 const Projects = () => {
     const projectsRef = useRef(null)
 
- useLayoutEffect(() => {
-    const ctx = gsap.context(() => {
-        gsap.from('.project-heading', {
-            y: 35,
-            opacity: 0,
-            duration: 0.8,
-            ease: 'power3.out',
-        })
+    useLayoutEffect(() => {
+        const ctx = gsap.context(() => {
+            gsap.from('.project-heading', {
+                y: 35,
+                opacity: 0,
+                duration: 0.8,
+                ease: 'power3.out',
+            })
 
-        gsap.from('.project-card', {
-            y: 50,
-            opacity: 0,
-            duration: 0.8,
-            stagger: 0.2,
-            ease: 'power3.out',
-            clearProps: 'all',
-        })
-    }, projectsRef)
+            gsap.from('.project-card', {
+                y: 50,
+                opacity: 0,
+                duration: 0.8,
+                stagger: 0.2,
+                ease: 'power3.out',
+                clearProps: 'all',
+            })
+        }, projectsRef)
 
-    return () => ctx.revert()
-}, [])
+        return () => ctx.revert()
+    }, [])
 
     return (
         <section
